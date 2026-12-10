@@ -1,6 +1,0 @@
-{
-  "name": "Portal Karyawan",
-  "description": "Aplikasi web PWA Portal Karyawan dengan backend Google Apps Script dan Google Sheets",
-  "requestFramePermissions": [],
-  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
-}
