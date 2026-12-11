@@ -1,6 +1,6 @@
 // Naikkan angka pada variabel V (misal 'portal-v2') setiap kali index.html berubah
 // agar HP karyawan otomatis memuat versi terbaru.
-const V = 'portal-v1';
+const V = 'portal-v2';
 
 const ASSETS = [
   './',
